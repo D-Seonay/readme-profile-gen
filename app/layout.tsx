@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Instrument_Serif, JetBrains_Mono } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 import { BMCWidget } from "@/components/BMCWidget";
 import { JsonLd } from "@/components/JsonLd";
@@ -100,6 +101,7 @@ export default function RootLayout({
           <BMCWidget />
           <Toaster />
         </ThemeWrapper>
+        <Script defer src="https://stats.seonay.eu/insight.js" data-website-id="ae63801c-660b-4a35-9ff2-976370f78fd5" data-domains="readme-profile-gen.seonay.com" strategy="afterInteractive" />
       </body>
     </html>
   );
